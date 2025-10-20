@@ -1,0 +1,24 @@
+{
+    "name": "fastatsu/standard-kit",
+    "description": "Fastatsu standard kit",
+    "require": {
+        "fastatsu/application": "dev-dev@dev",
+        "fastatsu/user": "dev-dev@dev",
+        "fastatsu/oauth-server": "dev-dev@dev",
+        "fastatsu/data-service": "dev-dev@dev",
+        "fastatsu/indexer": "dev-dev@dev"
+    },
+    "minimum-stability": "dev",
+    "license": [
+        "Proprietary"
+    ],
+    "autoload": {
+        "files": [
+            "bootstrap.php",
+            "src/functions.php"
+        ],
+        "psr-4": {
+            "Fastatsu\\StandardKit\\": "src/"
+        }
+    }
+}
